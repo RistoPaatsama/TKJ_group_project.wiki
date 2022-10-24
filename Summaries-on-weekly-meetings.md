@@ -19,3 +19,19 @@ Todo before next meeting:
 * Everyone brainstorms for the project
 * (optional) Installing and setting up node.js
 * (optional) Setting up gyro/accelerometer code.
+
+### Monday 24.10.2022. Notes taken by Matt. 
+
+Goals:
+* Finalize project plan.
+* Discuss the problems we faced with implementing I2C communication to the MPU2950 sensor.
+* Agree on priorities for the week.
+
+Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
+
+Todo before next meeting:
+* Start working on gesture analysis with the test data we have been given.
+* Set up I2C communication with the MPU2950 sensor. 
+* (optional) Installing and setting up node.js
+
+**Next meeting:** Friday 28.10. @10.00 
