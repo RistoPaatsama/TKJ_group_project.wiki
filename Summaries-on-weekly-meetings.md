@@ -1,4 +1,4 @@
-### Wednesday 19.10.2022. Notes taken by Matt. 
+## Wednesday 19.10.2022. Notes taken by Matt. 
 
 This was our first proper meeting. We met in room TS135 because it is the location of the gateway Sensortag. In retrospect, the layout of the room was not great for our purposes. 
 
@@ -20,7 +20,7 @@ Todo before next meeting:
 * (optional) Installing and setting up node.js
 * (optional) Setting up gyro/accelerometer code.
 
-### Monday 24.10.2022. Notes taken by Matt. 
+## Monday 24.10.2022. Notes taken by Matt. 
 
 Goals:
 * Finalize project plan.
