@@ -54,4 +54,4 @@ Todo Before next meeting:
 * Gather more clear data to use as simple
 * Collect data in an array and use moving average filter in project file
 * Having some simple gestures implemented
-**Next meeting: ** Thursday 03.11. @10.00 
+**Next meeting: ** Thursday 04.11. @16.00 
