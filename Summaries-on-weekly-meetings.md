@@ -11,7 +11,7 @@ Goals for meeting:
 
 In particular, we spent some time thinking about how exactly the finite state machine model should be constructed. We agreed on a separate task for 'gesture analysis', which returns back to the 'data collection task' if no gesture is recognized from the data. However, we were unsure if we should implement code for listening for incoming UART signals (such as id:BEEP) inside 'data collection' or in it's own task. We will finalize the state diagram on our next meeting on Monday before the deadline. 
 
-We also decided that we can have multiple gestures affecting a single parameter (eg. gestures for 'play' and 'walk' could both increase fitness and happiness levels, with play increasing happyness more than walk). We also discussed the possibility to add a fourth parameter, but we didn't settle on anything, although we may need to ask Ivan how exactly a fourth parameter is added.
+We also decided that we can have multiple gestures affecting a single parameter (eg. gestures for 'play' and 'walk' could both increase fitness and happiness levels, with play increasing happiness more than walk). We also discussed the possibility to add a fourth parameter, but we didn't settle on anything, although we may need to ask Ivan how exactly a fourth parameter is added.
 
 **Next meeting:** Monday 24.10. @16.00 
 
@@ -27,11 +27,31 @@ Goals:
 * Discuss the problems we faced with implementing I2C communication to the MPU2950 sensor.
 * Agree on priorities for the week.
 
-Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
+Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. 
+We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
 
 Todo before next meeting:
 * Start working on gesture analysis with the test data we have been given.
 * Set up I2C communication with the MPU2950 sensor. 
 * (optional) Installing and setting up node.js
 
-**Next meeting:** Friday 28.10. @10.00 
+**Next meeting: ** Friday 28.10. @10.00 
+
+## Friday 28.10.2022. Notes taken by khalil. 
+Goals:
+
+* Get the MPU2950 to properly work
+* Figure out which window is best for data gathering
+* First discussion about data analysis methods
+* Discuss clk interupts to send processed data to backend
+
+Matti got the MPU 2950 working, and we recorded some sample data where Risto used a moving average filter in a jupyter file to visualize how much noise we can reduce. Risto also worked on different windows to visualize data. Matti also worked on some buzzer sounds and we discussed how do we want to detect gestures from gathered data specifically for the petting motion. 
+we agreed on tracking velocity and position as the Sensor tag is moving and keeping track of a max distance to be used to detect a specific motion. we will start sending data to the backend next time as they backend will be up and running next week. we also discussed the possibility of gathering data in an array then filtering it before we send it to the backend 
+
+Todo Before next meeting:
+
+* Connect to backend via node.js
+* Gather more clear data to use as simple
+* Collect data in an array and use moving average filter in project file
+* Having some simple gestures implemented
+**Next meeting: ** Thursday 03.11. @10.00 
