@@ -1,3 +1,21 @@
+## Friday 04.11.2022 Notes taken by Risto.
+
+**Goals:**
+
+* HIGH PRIORITY, communication working (deadline: 13.11)
+* HIGH PRIORITY, finding simple gesture in a way it's repeatable (no deadline yet), ideally done this week
+* NORMAL PRIO, integrate Matts music system to the program (no deadline yet)
+
+**Summary:**
+
+Matti had implemented music system with the Buzzer which was very impressive. We can definitely utilize it later on the project when we get the basics going. We discussed about the new data that was visualized in Jupyter notebook. The new data provided much needed insight on the behavior of the MPU sensor. By now we have pretty good understanding on how it works. We also tried to get uART working with the backend, but we were unsuccessful. In the meeting we all agreed that it is necessary to get the project moving forward in a more scheduled manner. This means we need to setup actual deadlines and actively trying to achieve those deadlines, thus we decided to prioritize on making the communication working by the end of next week.
+
+PS. Using velocity as parameter for detecting gestures seemed trickier that originally thought. At the current state it is probably better to try to analyze gestures from the accelerometer data.
+
+**TODO**
+* uART messaging (send and rec)
+* finding gestures
+
 ## Friday 28.10.2022. Notes taken by khalil. 
 
 **Goals:**
