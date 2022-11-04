@@ -3,7 +3,7 @@
 **Goals:**
 
 * HIGH PRIORITY, communication working (deadline: 13.11)
-* HIGH PRIORITY, finding simple gesture in a way it's repeatable (no deadline yet), ideally done this week
+* HIGH PRIORITY, finding simple gesture in a way it's repeatable (no deadline yet), next done this week
 * NORMAL PRIO, integrate Matts music system to the program (no deadline yet)
 
 **Summary:**
