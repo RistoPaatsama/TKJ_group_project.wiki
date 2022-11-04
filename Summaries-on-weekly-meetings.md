@@ -1,3 +1,5 @@
+## Friday 4.11.2022. 
+
 ## Friday 28.10.2022. Notes taken by khalil. 
 
 **Goals:**
