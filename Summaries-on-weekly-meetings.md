@@ -1,17 +1,5 @@
-## Date. Notes taken by xxx
-
-**What we accomplished since last meeting:**
-* bullet point 1
-
-**Goals for this meeting:**
-* bullet point 1
-
-**Summary of meeting:**
-
-**ToDo before next meeting:**
-* bullet point 1
-
 ## Friday 28.10.2022. Notes taken by khalil. 
+
 **Goals:**
 
 * Get the MPU2950 to properly work
@@ -30,11 +18,11 @@ we agreed on tracking velocity and position as the Sensor tag is moving and keep
 * Collect data in an array and use moving average filter in project file
 * Having some simple gestures implemented
 
-**Next meeting:** Thursday 04.11. @16.00 
+**Next meeting:** Friday 04.11. @16.00 
 
 ## Monday 24.10.2022. Notes taken by Matt. 
 
-Goals:
+**Goals:**
 * Finalize project plan.
 * Discuss the problems we faced with implementing I2C communication to the MPU2950 sensor.
 * Agree on priorities for the week.
@@ -42,7 +30,7 @@ Goals:
 Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. 
 We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
 
-Todo before next meeting:
+**Todo before next meeting:**
 * Start working on gesture analysis with the test data we have been given.
 * Set up I2C communication with the MPU2950 sensor. 
 * (optional) Installing and setting up node.js
@@ -54,7 +42,7 @@ Todo before next meeting:
 
 This was our first proper meeting. We met in room TS135 because it is the location of the gateway Sensortag. In retrospect, the layout of the room was not great for our purposes. 
 
-Goals for meeting:
+**Goals for meeting:**
 * Make sure that everyone understands the code for the practice project we did in the Lab
 * Discuss the project requirements
 * Brainstorm about the project
@@ -67,7 +55,7 @@ We also decided that we can have multiple gestures affecting a single parameter 
 
 **Next meeting:** Monday 24.10. @16.00 
 
-Todo before next meeting:
+**Todo before next meeting:**
 * Everyone brainstorms for the project
 * (optional) Installing and setting up node.js
 * (optional) Setting up gyro/accelerometer code.
