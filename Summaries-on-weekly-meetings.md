@@ -1,3 +1,55 @@
+## Date. Notes taken by xxx
+
+**What we accomplished since last meeting:**
+* bullet point 1
+
+**Goals for this meeting:**
+* bullet point 1
+
+**Summary of meeting:**
+
+**ToDo before next meeting:**
+* bullet point 1
+
+## Friday 28.10.2022. Notes taken by khalil. 
+**Goals:**
+
+* Get the MPU2950 to properly work
+* Figure out which window is best for data gathering
+* First discussion about data analysis methods
+* Discuss clk interupts to send processed data to backend
+
+**Summary:**
+
+Matti got the MPU 2950 working, and we recorded some sample data where Risto used a moving average filter in a jupyter file to visualize how much noise we can reduce. Risto also worked on different windows to visualize data. Matti also worked on some buzzer sounds and we discussed how do we want to detect gestures from gathered data specifically for the petting motion. 
+we agreed on tracking velocity and position as the Sensor tag is moving and keeping track of a max distance to be used to detect a specific motion. we will start sending data to the backend next time as they backend will be up and running next week. we also discussed the possibility of gathering data in an array then filtering it before we send it to the backend 
+
+**Todo Before next meeting:**
+* Connect to backend via node.js
+* Gather more clear data to use as simple
+* Collect data in an array and use moving average filter in project file
+* Having some simple gestures implemented
+
+**Next meeting:** Thursday 04.11. @16.00 
+
+## Monday 24.10.2022. Notes taken by Matt. 
+
+Goals:
+* Finalize project plan.
+* Discuss the problems we faced with implementing I2C communication to the MPU2950 sensor.
+* Agree on priorities for the week.
+
+Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. 
+We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
+
+Todo before next meeting:
+* Start working on gesture analysis with the test data we have been given.
+* Set up I2C communication with the MPU2950 sensor. 
+* (optional) Installing and setting up node.js
+
+**Next meeting:** Friday 28.10. @10.00 
+
+
 ## Wednesday 19.10.2022. Notes taken by Matt. 
 
 This was our first proper meeting. We met in room TS135 because it is the location of the gateway Sensortag. In retrospect, the layout of the room was not great for our purposes. 
@@ -19,39 +71,3 @@ Todo before next meeting:
 * Everyone brainstorms for the project
 * (optional) Installing and setting up node.js
 * (optional) Setting up gyro/accelerometer code.
-
-## Monday 24.10.2022. Notes taken by Matt. 
-
-Goals:
-* Finalize project plan.
-* Discuss the problems we faced with implementing I2C communication to the MPU2950 sensor.
-* Agree on priorities for the week.
-
-Risto had done great work on writing up the project plan and including graphics for the state diagram and gestures. After we all agreed on the plan, we discussed some more about how gesture analysis should be done and whether our state machine was sufficient to handle our future plans for making the gestures better. 
-We agreed that figuring out how the gestures will be detected from the data is a priority because of all the potential problems we don't even know exist. Comparatively, we believe implementing program itself would be a lot easier, or at least more straightforward. We finished off out discussion on the MPU2950 and came to the conclusion that without further guidance from the staff we may not be able to set up the I2C communication with it. 
-
-Todo before next meeting:
-* Start working on gesture analysis with the test data we have been given.
-* Set up I2C communication with the MPU2950 sensor. 
-* (optional) Installing and setting up node.js
-
-**Next meeting: ** Friday 28.10. @10.00 
-
-## Friday 28.10.2022. Notes taken by khalil. 
-Goals:
-
-* Get the MPU2950 to properly work
-* Figure out which window is best for data gathering
-* First discussion about data analysis methods
-* Discuss clk interupts to send processed data to backend
-
-Matti got the MPU 2950 working, and we recorded some sample data where Risto used a moving average filter in a jupyter file to visualize how much noise we can reduce. Risto also worked on different windows to visualize data. Matti also worked on some buzzer sounds and we discussed how do we want to detect gestures from gathered data specifically for the petting motion. 
-we agreed on tracking velocity and position as the Sensor tag is moving and keeping track of a max distance to be used to detect a specific motion. we will start sending data to the backend next time as they backend will be up and running next week. we also discussed the possibility of gathering data in an array then filtering it before we send it to the backend 
-
-Todo Before next meeting:
-
-* Connect to backend via node.js
-* Gather more clear data to use as simple
-* Collect data in an array and use moving average filter in project file
-* Having some simple gestures implemented
-**Next meeting: ** Thursday 04.11. @16.00 
