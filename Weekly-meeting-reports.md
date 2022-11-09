@@ -11,7 +11,7 @@
 
 We started off discussing a few minor changes in our state machine, before delving deeper into how we want to implement certain things. We focused on the MPU data collection and real-time moving average calculation, as well as how we wanted to implement the gesture analysis task. We decided that because we can now communicate with the backend we should try to make a basic, bare-bones final product, which detects 1 simple gesture and is able to communicate to the backend. Our goal before next meeting is to get this basic product working. 
 
-**TOTO:**
+**TODO:**
 
 * task 0: sending data to be visualized
 * task 1: have sensortag sense basic left right movement and print to console
