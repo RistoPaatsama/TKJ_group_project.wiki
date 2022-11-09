@@ -1,3 +1,28 @@
+## Wednesday 09.11.2022. Notes taken by Matti.
+
+**Goals for the meeting:**
+
+* Specify concrete plan for what to do next
+* Discuss state machine changes
+* Clarify how MPU data collection function will work
+* Discuss communication task priority
+
+**Summary:**
+
+We started off discussing a few minor changes in our state machine, before delving deeper into how we want to implement certain things. We focused on the MPU data collection and real-time moving average calculation, as well as how we wanted to implement the gesture analysis task. We decided that because we can now communicate with the backend we should try to make a basic, bare-bones final product, which detects 1 simple gesture and is able to communicate to the backend. Our goal before next meeting is to get this basic product working. 
+
+**TOTO:**
+
+* task 0: sending data to be visualized
+* task 1: have sensortag sense basic left right movement and print to console
+* task 2: have sensortag send uart command to backend (and have it be registered)
+* task 3: add real time moving average, make sure it works
+* task 4: have sensortag react to recieved BEEP message by playing short melody
+* task 5: play jingle when gesture is detected
+* task 6: add 1 other gesture (very simple)
+* task 7: add 1 more parameter to backend
+* task 8: add button to activate/deactivate state machine
+
 ## Friday 04.11.2022 Notes taken by Risto.
 
 **Goals:**
