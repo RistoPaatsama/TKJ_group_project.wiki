@@ -32,7 +32,7 @@ Meanwhile, Matti started working on the lullaby. His goal was to create a new fu
 
 In the end the gesture detection was working acceptably, enabling us to change our focus to adding more features. 
 
-Goals from here:
+**Goals from here:**
 
 * Add wireless communication
 * Add means to toggle communication method (eg. button press)
