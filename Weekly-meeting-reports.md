@@ -1,3 +1,22 @@
+## Wednesday 30.11.2022 Notes taken by Risto.
+
+**Goals for the meeting:**
+
+* Finalize project, this includes;
+* Check for possible bugs
+* Make sure everything is running as intended
+* Make presentation plan
+* Practice current presentation plan (start to finish)
+
+We met in tellus around 9.00 and started working on the project. We had all the necessary pieces implemented and now we needed to put all together. We already had one working main file but this new iteration included pressure sensor, and the logic for it. Khali had come up with a neat idea that we should utilize the pressure sensor as a cheating method for the user. This way we could utilize the ACTIVATE msg. Matt had also come up with a way to send data for the backend to be visualized. We had some small problems implementing the new features to the current main project but managed to do it in the end.
+
+We also made presentation plan and went through it couple of times, without bigger problems. There are still some things to be done, which is merging the current master with the work in progress branch (Khalil). Also we need to put together a .zip file where we are including all the files that we made changes or created, and all the other project files that are in the drive.
+
+**TODO:**
+* Merge master with Khalil (done)
+* Create .zip for returnables
+* Return .zip to lovelace
+
 ## Wednesday 09.11.2022. Notes taken by Matti.
 
 **Goals for the meeting:**
