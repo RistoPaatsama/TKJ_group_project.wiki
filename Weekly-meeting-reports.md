@@ -17,6 +17,14 @@ We also made presentation plan and went through it couple of times, without bigg
 * Create .zip for returnables
 * Return .zip to lovelace
 
+## Saturday 19.11.2022. Notes taken by Matti.
+
+**Goals for the meeting:**
+
+* add goals here
+
+**Summary**:
+
 ## Wednesday 09.11.2022. Notes taken by Matti.
 
 **Goals for the meeting:**
