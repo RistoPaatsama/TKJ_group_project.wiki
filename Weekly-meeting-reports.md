@@ -21,9 +21,26 @@ We also made presentation plan and went through it couple of times, without bigg
 
 **Goals for the meeting:**
 
-* add goals here
+* Get (naive) gesture analysis working
+* Lullaby playing when dark
 
 **Summary**:
+
+We met as Ristos home because it was a better location to work. We really wanted to get the gesture detection working at an acceptable level, but our focus was on reliability and simplicity not the sophistication of our gesture analysis. Before today we had only one gesture implemented. Risto and Khalil worked on the thresholds for the existing gesture, then added two more gestures to affect the other two parameters in the backend. They made use of the existing data we had collected from the MPU and which was visualized in a Jupyter Notebook to chose the right thresholds. 
+
+Meanwhile, Matti started working on the lullaby. His goal was to create a new function that would play the song, but that could be seamlessly interrupted with a change in programState. Because of the need to share the Sensor Tag he did not get the functionality working acceptably. 
+
+In the end the gesture detection was working acceptably, enabling us to change our focus to adding more features. 
+
+Goals from here:
+
+* Add wireless communication
+* Add means to toggle communication method (eg. button press)
+* Add pressure sensor (to detect clap)
+* Add sending of data to backend to be visualized
+* Fix UART problems
+* Add sending of messages to be shown (eg. light level bar)
+* Add PWM
 
 ## Wednesday 09.11.2022. Notes taken by Matti.
 
